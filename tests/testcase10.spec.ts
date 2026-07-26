@@ -14,6 +14,5 @@ test('Verification of cart',async({page})=>{
 
     const cartPageObj = new CartPage(page)
     await expect(cartPageObj.cartPageTitle).toHaveText("Your Cart")
-    await cartPageObj.goToCheckoutPage()
-   
+    await cartPageObj.goToCheckoutPage()   
 })
